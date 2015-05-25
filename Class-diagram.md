@@ -4,7 +4,7 @@ This is a simplified class diagram of the program
 The simulation is split up in 5 basic parts
 
 ###WorldModel
-Contains model of world including creatures and food.
+Contains model of world including **Creatures** and **Food**.
 
 ###WorldView
 Responsible for graphical display of the **WorldModel**.
