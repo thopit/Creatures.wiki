@@ -1,1 +1,12 @@
-Welcome to the Creatures wiki!
+##Overview
+
+![Main view of creatures](http://i.imgur.com/SWLUHUf.png)
+The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. On the right side you can change the speed of the world and see some basic information about the world.
+
+##Handling
+You can drag the mouse to move the display and scroll your mouse wheel to zoom.
+The speed of the simulation can be change with slider on the right or via + and - on the keyboard.
+In the "Creation" menu a new world and new creatures can be added. (The creation of multiple creatures at once will be added later) The "File" menu is also not yet implemented.
+
+![Statistics view](http://i.imgur.com/AvEgSrA.png)
+In the "Statistics" menu you can see statistics in a graph. A right click on the graph will show more options. Selecting an area in the graph will zoom inside that area. Selective display of single variables will be added in the future.
