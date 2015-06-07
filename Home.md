@@ -5,11 +5,14 @@ The main view is divided in two parts: On the left side there is the graphical d
 
 ##Handling
 You can drag the mouse to move the display and scroll your mouse wheel to zoom.
-The speed of the simulation can be change with slider on the right or via + and - on the keyboard.
-In the "Creation" menu a new world and new creatures can be added. In the creation of several creatures you can give a base-value and a variation for attributes (A base-value of 100 with variation of 10 means values of 90-110 are possible)
+The speed of the simulation can be change with the slider on the right or via + and - on the keyboard.
 
+In the **File** menu you can save gathered statistics in a CSV-file.
+In the **Creation** menu a new world and new creatures can be added. In the creation of several creatures you can give a base-value and a variation for attributes (A base-value of 100 with variation of 10 means values of 90-110 are possible)
+
+##Statistics
 ![Statistics view](http://i.imgur.com/AvEgSrA.png)
-In the "Statistics" menu you can see statistics in a graph. A right click on the graph will show more options. Selecting an area in the graph will zoom inside that area. Selective display of single variables will be added in the future.
+In the **Statistics** menu you can see statistics in a graph. A right click on the graph will show more options. Selecting an area in the graph will zoom inside that area. Selective display of single variables will be added in the future.
 
 ##Code overview
 ###Class diagram
