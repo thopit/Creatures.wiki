@@ -1,7 +1,8 @@
 ##Overview
 
 ![Main view of creatures](http://i.imgur.com/SWLUHUf.png)
-The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. On the right side you can change the speed and see some basic information about the world.
+The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. The left number above a creature is it's age, the right number it's energy. 
+On the right side of the view you can change the speed and see some basic information about the world.
 
 ##Handling
 You can drag the mouse to move the display and scroll your mouse wheel to zoom.
