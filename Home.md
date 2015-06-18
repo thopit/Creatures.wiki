@@ -13,7 +13,7 @@ In the **Creation** menu a new world and new creatures can be added. In the crea
 
 ##Statistics
 ![Statistics view](http://i.imgur.com/AvEgSrA.png)
-In the **Statistics** menu you can see statistics in a graph. A right click on the graph will show more options. Selecting an area in the graph will zoom inside that area. Selective display of single variables will be added in the future.
+In the **Statistics** menu you can see statistics in a graph. A right click on the graph will show more options. Selecting an area in the graph will zoom inside that area. On the bottom the variables to be displayed can be selected.
 
 ##Code overview
 ###Class diagram
