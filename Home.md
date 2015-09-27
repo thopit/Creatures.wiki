@@ -1,15 +1,15 @@
 ##Overview
 
 ![Main view of creatures](http://i.imgur.com/SWLUHUf.png)
-The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. The left number above a creature is it's age, the right number it's energy. 
+The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. The first number above a creature is it's age, the second number it's energy. 
 On the right side of the view you can change the speed and see some basic information about the world.
 
 ##Handling
 You can drag the mouse to move the display and scroll your mouse wheel to zoom.
-The speed of the simulation can be change with the slider on the right or via + and - on the keyboard.
+The speed of the simulation can be changed with the slider on the right or via + and - on the keyboard.
 
 In the **File** menu you can save gathered statistics in a CSV-file.
-In the **Creation** menu a new world and new creatures can be added. In the creation of several creatures you can give a base-value and a variation for attributes (A base-value of 100 with variation of 10 means values of 90-110 are possible)
+In the **Creation** menu a new world and new creatures can be added. When creating several creatures a base-value and a variation for attributes has to be specified (A base-value of 100 with variation of 10 means values of 90-110 are possible)
 
 ##Statistics
 ![Statistics view](http://i.imgur.com/AvEgSrA.png)
