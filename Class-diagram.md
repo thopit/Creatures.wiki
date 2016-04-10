@@ -13,7 +13,7 @@ Responsible for graphical display of the **WorldModel**.
 Responsible for manipulations of the **WorldModel** and **WorldView**. Contains the **WorldUpdater** which handles regular updates of the model at each tick.
 
 ###WorldInputListener
-Listens to keyboard and mouse input. To change the state of the **WorldModel** it uses the **WorldController**.
+Listens to keyboard and mouse input. To change the state of the program it uses the **WorldController**.
 
 ###Statistics
 Contains **StatElements** that represent aggregate states of the **WorldModel** at a specific time.
