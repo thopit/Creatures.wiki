@@ -10,7 +10,7 @@ Contains model of world including **Creatures** and **Food**.
 Responsible for graphical display of the **WorldModel**.
 
 ###WorldController
-Responsible for manipulations of the **WorldModel**. Contains the **WorldUpdater** which handles regular updates of the model at each tick.
+Responsible for manipulations of the **WorldModel** and **WorldView**. Contains the **WorldUpdater** which handles regular updates of the model at each tick.
 
 ###WorldInputListener
 Listens to keyboard and mouse input. To change the state of the **WorldModel** it uses the **WorldController**.
