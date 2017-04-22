@@ -3,17 +3,17 @@ This is a simplified class diagram of the program:
 
 The simulation is split up in 5 basic parts:
 
-###WorldModel
+### WorldModel
 Contains model of world including **Creatures** and **Food**.
 
-###WorldView
+### WorldView
 Responsible for graphical display of the **WorldModel**.
 
-###WorldController
+### WorldController
 Responsible for manipulations of the **WorldModel** and **WorldView**. Contains the **WorldUpdater** which handles regular updates of the model at each tick.
 
-###WorldInputListener
+### WorldInputListener
 Listens to keyboard and mouse input. To change the state of the program it uses the **WorldController**.
 
-###Statistics
+### Statistics
 Contains **StatElements** that represent aggregate states of the **WorldModel** at a specific time.
