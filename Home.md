@@ -1,7 +1,7 @@
 ## Overview
 
 ![Main view of creatures](http://i.imgur.com/03Cn22F.png)
-The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. The first number above a creature is it's age, the second number it's energy. 
+The main view is divided in two parts: On the left side there is the graphical display of the world. You can see creatures moving around as well as food. The first number above a creature is its age, the second number its energy. 
 On the right side of the view you can change simulation variables and see some basic information about the world.
 
 ## Handling
